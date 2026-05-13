@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FakeGPS</string>
+    <string name="screen_subtitle">Elige una ubicacion falsa para pruebas del dispositivo.</string>
+    <string name="latitude">Latitud</string>
+    <string name="longitude">Longitud</string>
+    <string name="apply_coordinates">Aplicar coordenadas</string>
+    <string name="start">Iniciar</string>
+    <string name="stop">Detener</string>
+    <string name="status_running">Ubicacion mock activa</string>
+    <string name="status_stopped">Ubicacion mock detenida</string>
+    <string name="status_failed">Error en ubicacion mock</string>
+    <string name="map_loading">Cargando mapa…</string>
+    <string name="error_invalid_coordinates">Introduce una latitud y longitud validas.</string>
+    <string name="error_mock_not_enabled">Elige FakeGPS como app de ubicacion simulada en Opciones de desarrollador.</string>
+    <string name="error_provider_unavailable">Los proveedores de ubicacion no estan disponibles en este dispositivo.</string>
+    <string name="error_unknown">No se pudo iniciar la ubicacion mock.</string>
+    <string name="developer_options_hint">Activa Opciones de desarrollador y selecciona FakeGPS como app de ubicacion simulada antes de iniciar.</string>
+</resources>

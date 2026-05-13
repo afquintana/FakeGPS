@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FakeGPS</string>
+    <string name="screen_subtitle">Pilih lokasi palsu untuk pengujian perangkat.</string>
+    <string name="latitude">Lintang</string>
+    <string name="longitude">Bujur</string>
+    <string name="apply_coordinates">Terapkan koordinat</string>
+    <string name="start">Mulai</string>
+    <string name="stop">Berhenti</string>
+    <string name="status_running">Lokasi mock berjalan</string>
+    <string name="status_stopped">Lokasi mock berhenti</string>
+    <string name="status_failed">Lokasi mock gagal</string>
+    <string name="map_loading">Memuat peta…</string>
+    <string name="error_invalid_coordinates">Masukkan lintang dan bujur yang valid.</string>
+    <string name="error_mock_not_enabled">Pilih FakeGPS sebagai aplikasi lokasi tiruan di Developer options.</string>
+    <string name="error_provider_unavailable">Penyedia lokasi tidak tersedia di perangkat ini.</string>
+    <string name="error_unknown">Tidak dapat memulai lokasi mock.</string>
+    <string name="developer_options_hint">Aktifkan Developer options dan pilih FakeGPS sebagai aplikasi lokasi tiruan sebelum memulai.</string>
+</resources>

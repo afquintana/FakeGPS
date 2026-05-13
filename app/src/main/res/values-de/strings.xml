@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FakeGPS</string>
+    <string name="screen_subtitle">Wahle einen falschen Standort fur Geratetests aus.</string>
+    <string name="latitude">Breitengrad</string>
+    <string name="longitude">Langengrad</string>
+    <string name="apply_coordinates">Koordinaten anwenden</string>
+    <string name="start">Starten</string>
+    <string name="stop">Stoppen</string>
+    <string name="status_running">Mock-Standort aktiv</string>
+    <string name="status_stopped">Mock-Standort gestoppt</string>
+    <string name="status_failed">Mock-Standort fehlgeschlagen</string>
+    <string name="map_loading">Karte wird geladen…</string>
+    <string name="error_invalid_coordinates">Gib einen gultigen Breiten- und Langengrad ein.</string>
+    <string name="error_mock_not_enabled">Wahle FakeGPS in den Entwickleroptionen als App fur simulierte Standorte aus.</string>
+    <string name="error_provider_unavailable">Standortanbieter sind auf diesem Gerat nicht verfugbar.</string>
+    <string name="error_unknown">Der Mock-Standort konnte nicht gestartet werden.</string>
+    <string name="developer_options_hint">Aktiviere die Entwickleroptionen und wahle FakeGPS als App fur simulierte Standorte aus.</string>
+</resources>

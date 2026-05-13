@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FakeGPS</string>
+    <string name="screen_subtitle">Select a fake location for device testing.</string>
+    <string name="latitude">Latitude</string>
+    <string name="longitude">Longitude</string>
+    <string name="apply_coordinates">Apply coordinates</string>
+    <string name="start">Start</string>
+    <string name="stop">Stop</string>
+    <string name="status_running">Mock location running</string>
+    <string name="status_stopped">Mock location stopped</string>
+    <string name="status_failed">Mock location failed</string>
+    <string name="map_loading">Loading map…</string>
+    <string name="error_invalid_coordinates">Enter a valid latitude and longitude.</string>
+    <string name="error_mock_not_enabled">Choose FakeGPS as the mock location app in Android Developer options.</string>
+    <string name="error_provider_unavailable">Location providers are unavailable on this device.</string>
+    <string name="error_unknown">Could not start the mock location.</string>
+    <string name="developer_options_hint">Enable Developer options and select FakeGPS as the mock location app before starting.</string>
+</resources>

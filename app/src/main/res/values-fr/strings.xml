@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FakeGPS</string>
+    <string name="screen_subtitle">Selectionnez une position fictive pour tester le dispositif.</string>
+    <string name="latitude">Latitude</string>
+    <string name="longitude">Longitude</string>
+    <string name="apply_coordinates">Appliquer les coordonnees</string>
+    <string name="start">Demarrer</string>
+    <string name="stop">Arreter</string>
+    <string name="status_running">Position fictive active</string>
+    <string name="status_stopped">Position fictive arretee</string>
+    <string name="status_failed">Echec de la position fictive</string>
+    <string name="map_loading">Chargement de la carte…</string>
+    <string name="error_invalid_coordinates">Saisissez une latitude et une longitude valides.</string>
+    <string name="error_mock_not_enabled">Choisissez FakeGPS comme app de position fictive dans les options pour developpeurs.</string>
+    <string name="error_provider_unavailable">Les fournisseurs de position ne sont pas disponibles sur cet appareil.</string>
+    <string name="error_unknown">Impossible de demarrer la position fictive.</string>
+    <string name="developer_options_hint">Activez les options pour developpeurs et selectionnez FakeGPS comme app de position fictive avant de demarrer.</string>
+</resources>

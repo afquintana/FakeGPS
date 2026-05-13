@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FakeGPS</string>
+    <string name="screen_subtitle">デバイステスト用の偽の位置を選択します。</string>
+    <string name="latitude">緯度</string>
+    <string name="longitude">経度</string>
+    <string name="apply_coordinates">座標を適用</string>
+    <string name="start">開始</string>
+    <string name="stop">停止</string>
+    <string name="status_running">モック位置情報が実行中</string>
+    <string name="status_stopped">モック位置情報は停止中</string>
+    <string name="status_failed">モック位置情報に失敗</string>
+    <string name="map_loading">地図を読み込み中…</string>
+    <string name="error_invalid_coordinates">有効な緯度と経度を入力してください。</string>
+    <string name="error_mock_not_enabled">開発者向けオプションで FakeGPS を仮の現在地アプリとして選択してください。</string>
+    <string name="error_provider_unavailable">このデバイスでは位置情報プロバイダを利用できません。</string>
+    <string name="error_unknown">モック位置情報を開始できませんでした。</string>
+    <string name="developer_options_hint">開始前に開発者向けオプションを有効にし、FakeGPS を仮の現在地アプリとして選択してください。</string>
+</resources>

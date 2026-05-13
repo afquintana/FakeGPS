@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FakeGPS</string>
+    <string name="screen_subtitle">Выберите фиктивное местоположение для тестирования устройства.</string>
+    <string name="latitude">Широта</string>
+    <string name="longitude">Долгота</string>
+    <string name="apply_coordinates">Применить координаты</string>
+    <string name="start">Запустить</string>
+    <string name="stop">Остановить</string>
+    <string name="status_running">Фиктивное местоположение активно</string>
+    <string name="status_stopped">Фиктивное местоположение остановлено</string>
+    <string name="status_failed">Ошибка фиктивного местоположения</string>
+    <string name="map_loading">Загрузка карты…</string>
+    <string name="error_invalid_coordinates">Введите корректную широту и долготу.</string>
+    <string name="error_mock_not_enabled">Выберите FakeGPS как приложение фиктивного местоположения в параметрах разработчика.</string>
+    <string name="error_provider_unavailable">Поставщики местоположения недоступны на этом устройстве.</string>
+    <string name="error_unknown">Не удалось запустить фиктивное местоположение.</string>
+    <string name="developer_options_hint">Включите параметры разработчика и выберите FakeGPS как приложение фиктивного местоположения перед запуском.</string>
+</resources>

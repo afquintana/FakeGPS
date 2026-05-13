@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FakeGPS</string>
+    <string name="screen_subtitle">اختر موقعا وهميا لاختبار الجهاز.</string>
+    <string name="latitude">خط العرض</string>
+    <string name="longitude">خط الطول</string>
+    <string name="apply_coordinates">تطبيق الاحداثيات</string>
+    <string name="start">بدء</string>
+    <string name="stop">ايقاف</string>
+    <string name="status_running">الموقع الوهمي يعمل</string>
+    <string name="status_stopped">الموقع الوهمي متوقف</string>
+    <string name="status_failed">فشل الموقع الوهمي</string>
+    <string name="map_loading">جار تحميل الخريطة…</string>
+    <string name="error_invalid_coordinates">ادخل خط عرض وخط طول صالحين.</string>
+    <string name="error_mock_not_enabled">اختر FakeGPS كتطبيق الموقع الوهمي في خيارات المطور.</string>
+    <string name="error_provider_unavailable">موفرو الموقع غير متاحين على هذا الجهاز.</string>
+    <string name="error_unknown">تعذر بدء الموقع الوهمي.</string>
+    <string name="developer_options_hint">فعل خيارات المطور واختر FakeGPS كتطبيق الموقع الوهمي قبل البدء.</string>
+</resources>

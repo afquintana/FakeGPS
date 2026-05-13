@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FakeGPS</string>
+    <string name="screen_subtitle">기기 테스트용 가짜 위치를 선택하세요.</string>
+    <string name="latitude">위도</string>
+    <string name="longitude">경도</string>
+    <string name="apply_coordinates">좌표 적용</string>
+    <string name="start">시작</string>
+    <string name="stop">중지</string>
+    <string name="status_running">모의 위치 실행 중</string>
+    <string name="status_stopped">모의 위치 중지됨</string>
+    <string name="status_failed">모의 위치 실패</string>
+    <string name="map_loading">지도를 불러오는 중…</string>
+    <string name="error_invalid_coordinates">유효한 위도와 경도를 입력하세요.</string>
+    <string name="error_mock_not_enabled">개발자 옵션에서 FakeGPS를 모의 위치 앱으로 선택하세요.</string>
+    <string name="error_provider_unavailable">이 기기에서 위치 제공자를 사용할 수 없습니다.</string>
+    <string name="error_unknown">모의 위치를 시작할 수 없습니다.</string>
+    <string name="developer_options_hint">시작하기 전에 개발자 옵션을 켜고 FakeGPS를 모의 위치 앱으로 선택하세요.</string>
+</resources>

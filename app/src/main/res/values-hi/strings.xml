@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FakeGPS</string>
+    <string name="screen_subtitle">डिवाइस परीक्षण के लिए नकली स्थान चुनें.</string>
+    <string name="latitude">अक्षांश</string>
+    <string name="longitude">देशांतर</string>
+    <string name="apply_coordinates">निर्देशांक लागू करें</string>
+    <string name="start">शुरू करें</string>
+    <string name="stop">रोकें</string>
+    <string name="status_running">मॉक स्थान चल रहा है</string>
+    <string name="status_stopped">मॉक स्थान रुका है</string>
+    <string name="status_failed">मॉक स्थान विफल</string>
+    <string name="map_loading">मैप लोड हो रहा है…</string>
+    <string name="error_invalid_coordinates">मान्य अक्षांश और देशांतर दर्ज करें.</string>
+    <string name="error_mock_not_enabled">Developer options में FakeGPS को mock location app के रूप में चुनें.</string>
+    <string name="error_provider_unavailable">इस डिवाइस पर स्थान प्रदाता उपलब्ध नहीं हैं.</string>
+    <string name="error_unknown">मॉक स्थान शुरू नहीं हो सका.</string>
+    <string name="developer_options_hint">शुरू करने से पहले Developer options चालू करें और FakeGPS को mock location app चुनें.</string>
+</resources>
